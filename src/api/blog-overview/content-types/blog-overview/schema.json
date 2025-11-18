@@ -1,0 +1,19 @@
+{
+  "kind": "collectionType",
+  "collectionName": "blog_overviews",
+  "info": {
+    "singularName": "blog-overview",
+    "pluralName": "blog-overviews",
+    "displayName": "BlogOverview"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "block": {
+      "type": "customField",
+      "customField": "global::dependent-dropdown"
+    }
+  }
+}
